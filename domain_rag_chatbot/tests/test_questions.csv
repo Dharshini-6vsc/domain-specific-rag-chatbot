@@ -1,0 +1,16 @@
+question,expected_answer_or_check,expected_source,expected_page,test_type
+What is the employee handbook about?,It introduces company workplace policies and guidance,sample_company_handbook.pdf,1,answerable
+What are the standard office hours?,The sample handbook states the standard office hours,sample_company_handbook.pdf,1,answerable
+How should employees request leave?,The sample handbook describes the leave request process,sample_company_handbook.pdf,2,answerable
+Who should employees contact for IT support?,The sample handbook identifies the IT support contact,sample_company_handbook.pdf,2,answerable
+What is the meeting room booking procedure?,The sample handbook describes room booking,sample_company_handbook.pdf,3,answerable
+What should employees do if they identify a security concern?,The sample handbook gives a security reporting process,sample_company_handbook.pdf,3,answerable
+What is the policy for strong passwords?,The sample handbook gives password guidance,sample_company_handbook.pdf,3,answerable
+What is the process for reporting an absence?,The sample handbook describes absence reporting,sample_company_handbook.pdf,2,answerable
+What is the company's mission statement?,The sample handbook includes a sample mission statement,sample_company_handbook.pdf,1,answerable
+How should visitors be registered?,The sample handbook describes visitor registration,sample_company_handbook.pdf,2,answerable
+What is the official CEO's personal phone number?,This information is not included in the sample PDF,, ,unanswerable
+Which stock exchange is the company listed on?,This information is not included in the sample PDF,, ,unanswerable
+What was the company's revenue last year?,This information is not included in the sample PDF,, ,unanswerable
+What is the Wi-Fi password?,This information is not included in the sample PDF,, ,unanswerable
+What is the home address of the HR manager?,This information is not included in the sample PDF,, ,unanswerable
